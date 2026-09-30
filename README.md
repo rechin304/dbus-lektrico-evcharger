@@ -10,6 +10,7 @@ Idea is inspired on @vikt0rm project and linked below.
 This project is my first with the Victron Venus OS, so I took some ideas and approaches from the following projects: 
 - https://github.com/vikt0rm/dbus-goecharger
 - https://github.com/victronenergy/venus/wiki/dbus#pv-inverters
+
 Many thanks for sharing the knowledge.
 
 ## How it works
